@@ -1,0 +1,7 @@
+#include "edit-bar/helpers.cpp"
+#include "edit-bar/font-widgets.cpp"
+#include "edit-bar/actions.cpp"
+#include "edit-bar/actions-state.cpp"
+#include "edit-bar/tables.cpp"
+#include "edit-bar/bar.cpp"
+#include "edit-bar/strip.cpp"

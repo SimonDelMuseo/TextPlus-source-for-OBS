@@ -1,0 +1,39 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="fluent/add-16-regular.svg">icons/fluent/add-16-regular.svg</file>
+        <file alias="fluent/align-center-horizontal-20-regular.svg">icons/fluent/align-center-horizontal-20-regular.svg</file>
+        <file alias="fluent/align-end-vertical-20-regular.svg">icons/fluent/align-end-vertical-20-regular.svg</file>
+        <file alias="fluent/app-folder-hint-20-regular.svg">icons/fluent/app-folder-hint-20-regular.svg</file>
+        <file alias="fluent/apps-list-20-regular.svg">icons/fluent/apps-list-20-regular.svg</file>
+        <file alias="fluent/arrow-redo-16-regular.svg">icons/fluent/arrow-redo-16-regular.svg</file>
+        <file alias="fluent/arrow-undo-16-regular.svg">icons/fluent/arrow-undo-16-regular.svg</file>
+        <file alias="fluent/calendar-clock-16-regular.svg">icons/fluent/calendar-clock-16-regular.svg</file>
+        <file alias="fluent/clipboard-letter-16-regular.svg">icons/fluent/clipboard-letter-16-regular.svg</file>
+        <file alias="fluent/clipboard-paste-16-regular.svg">icons/fluent/clipboard-paste-16-regular.svg</file>
+        <file alias="fluent/color-16-regular.svg">icons/fluent/color-16-regular.svg</file>
+        <file alias="fluent/color-line-16-regular.svg">icons/fluent/color-line-16-regular.svg</file>
+        <file alias="fluent/copy-16-regular.svg">icons/fluent/copy-16-regular.svg</file>
+        <file alias="fluent/cut-16-regular.svg">icons/fluent/cut-16-regular.svg</file>
+        <file alias="fluent/eraser-20-regular.svg">icons/fluent/eraser-20-regular.svg</file>
+        <file alias="fluent/font-space-tracking-in-16-filled.svg">icons/fluent/font-space-tracking-in-16-filled.svg</file>
+        <file alias="fluent/font-space-tracking-out-16-filled.svg">icons/fluent/font-space-tracking-out-16-filled.svg</file>
+        <file alias="fluent/highlight-16-regular.svg">icons/fluent/highlight-16-regular.svg</file>
+        <file alias="fluent/subtract-16-regular.svg">icons/fluent/subtract-16-regular.svg</file>
+        <file alias="fluent/symbols-16-regular.svg">icons/fluent/symbols-16-regular.svg</file>
+        <file alias="fluent/table-20-regular.svg">icons/fluent/table-20-regular.svg</file>
+        <file alias="fluent/text-16-regular.svg">icons/fluent/text-16-regular.svg</file>
+        <file alias="fluent/text-align-center-16-regular.svg">icons/fluent/text-align-center-16-regular.svg</file>
+        <file alias="fluent/text-align-left-16-regular.svg">icons/fluent/text-align-left-16-regular.svg</file>
+        <file alias="fluent/text-align-right-16-regular.svg">icons/fluent/text-align-right-16-regular.svg</file>
+        <file alias="fluent/text-bold-16-regular.svg">icons/fluent/text-bold-16-regular.svg</file>
+        <file alias="fluent/text-case-uppercase-20-regular.svg">icons/fluent/text-case-uppercase-20-regular.svg</file>
+        <file alias="fluent/text-change-case-16-regular.svg">icons/fluent/text-change-case-16-regular.svg</file>
+        <file alias="fluent/text-color-16-regular.svg">icons/fluent/text-color-16-regular.svg</file>
+        <file alias="fluent/text-indent-decrease-16-regular.svg">icons/fluent/text-indent-decrease-16-regular.svg</file>
+        <file alias="fluent/text-indent-increase-16-regular.svg">icons/fluent/text-indent-increase-16-regular.svg</file>
+        <file alias="fluent/text-italic-16-regular.svg">icons/fluent/text-italic-16-regular.svg</file>
+        <file alias="fluent/text-line-spacing-16-regular.svg">icons/fluent/text-line-spacing-16-regular.svg</file>
+        <file alias="fluent/text-strikethrough-16-regular.svg">icons/fluent/text-strikethrough-16-regular.svg</file>
+        <file alias="fluent/text-underline-16-filled.svg">icons/fluent/text-underline-16-filled.svg</file>
+    </qresource>
+</RCC>
