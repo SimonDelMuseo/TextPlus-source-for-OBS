@@ -19,6 +19,8 @@
 #define TEXT_CX 320
 #define TEXT_CY 180
 
+#define TEXTPLUS_VERSION "1.0.0"
+
 struct TextSource {
     obs_source_t *source = nullptr;
     gs_texture_t *tex = nullptr;
@@ -179,10 +181,17 @@ static bool text_edit_clicked(obs_properties_t *props,
 static obs_properties_t *text_get_properties(void *data)
 {
     UNUSED_PARAMETER(data);
-
     obs_properties_t *props = obs_properties_create();
     obs_properties_add_button(props, "edit_text", obs_module_text("EditText"),
                                text_edit_clicked);
+
+    obs_properties_add_text(
+        props, "signature",
+        "<a href=\"https://github.com/SimonDelMuseo/TextPlus-source-for-OBS/\""
+        "releases\">Text+</a> (" TEXTPLUS_VERSION ") by "
+        "<a href=\"https://simondelmuseo.github.io/estudio33/\">"
+        "SimónDelMuseo</a>",
+        OBS_TEXT_INFO);
     return props;
 }
 
